@@ -1,0 +1,79 @@
+ERROR - 2026-04-20 10:26:00 --> Unknown column 'image' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('INSERT INTO `our_client` (`image`) VALUES (\'1776680760_a7e1bc3cc46da1c35519.jpeg\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `our_client` (`image`) VALUES (\'1776680760_a7e1bc3cc46da1c35519.jpeg\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `our_client` (`image`) VALUES (\'1776680760_a7e1bc3cc46da1c35519.jpeg\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `our_client` (`image`) VALUES (:image:)', [...], false)
+ 5 APPPATH/Controllers/Admin.php(441): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->client_image_save()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-20 10:26:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'image' in 'field list'
+[Method: POST, Route: admin/client_image_save]
+in SYSTEMPATH/Database/BaseConnection.php on line 865.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `our_client` (`image`) VALUES (:image:)', [...], false)
+ 2 APPPATH/Controllers/Admin.php(441): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->client_image_save()
+ 4 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 5 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-20 10:26:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'image' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 310.
+ 1 SYSTEMPATH/Database/BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `our_client` (`image`) VALUES (\'1776680760_a7e1bc3cc46da1c35519.jpeg\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `our_client` (`image`) VALUES (\'1776680760_a7e1bc3cc46da1c35519.jpeg\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `our_client` (`image`) VALUES (:image:)', [...], false)
+ 4 APPPATH/Controllers/Admin.php(441): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->client_image_save()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-20 10:26:00 --> [Caused by] mysqli_sql_exception: Unknown column 'image' in 'field list'
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query('INSERT INTO `our_client` (`image`) VALUES (\'1776680760_a7e1bc3cc46da1c35519.jpeg\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `our_client` (`image`) VALUES (\'1776680760_a7e1bc3cc46da1c35519.jpeg\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `our_client` (`image`) VALUES (\'1776680760_a7e1bc3cc46da1c35519.jpeg\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `our_client` (`image`) VALUES (:image:)', [...], false)
+ 5 APPPATH/Controllers/Admin.php(441): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->client_image_save()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-20 10:30:21 --> ErrorException: Undefined property: CodeIgniter\View\View::$commonModel
+[Method: GET, Route: portfolio]
+in APPPATH/Views/user/include/footer.php on line 13.
+ 1 APPPATH/Views/user/include/footer.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$commonModel', '/Applications/MAMP/htdocs/ibh_main/app/Views/user/include/footer.php', 13)
+ 2 APPPATH/Views/user/portfolio.php(78): include('/Applications/MAMP/htdocs/ibh_main/app/Views/user/include/footer.php')
+ 3 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/user/portfolio.php')
+ 4 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('user/portfolio', [], true)
+ 6 APPPATH/Controllers/User.php(139): view('user/portfolio', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\User->portfolio()
+ 8 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 9 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-20 10:30:26 --> ErrorException: Undefined property: CodeIgniter\View\View::$commonModel
+[Method: GET, Route: /]
+in APPPATH/Views/user/include/footer.php on line 13.
+ 1 APPPATH/Views/user/include/footer.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$commonModel', '/Applications/MAMP/htdocs/ibh_main/app/Views/user/include/footer.php', 13)
+ 2 APPPATH/Views/user/index.php(334): include('/Applications/MAMP/htdocs/ibh_main/app/Views/user/include/footer.php')
+ 3 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/user/index.php')
+ 4 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('user/index', [], true)
+ 6 APPPATH/Controllers/User.php(36): view('user/index', [...])
+ 7 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\User->index()
+ 8 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 9 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

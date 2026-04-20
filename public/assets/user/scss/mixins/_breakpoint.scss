@@ -1,0 +1,53 @@
+// Breakpoints
+$breakpoints: (
+  xs: 0,
+  sm: 575px,
+  md: 767px,
+  lg: 991px,
+  xl: 1199px,
+  xxl: 1399px,
+);
+
+// 🔹 Min-width query (+1px fix)
+@mixin min($break) {
+  $value: map-get($breakpoints, $break);
+  @if $value != null {
+    $fixed: if($value > 0, $value + 1px, 0); // xs:0 stays 0
+    @media only screen and (min-width: $fixed) {
+      @content;
+    }
+  } @else {
+    @warn "Breakpoint `#{$break}` not found in $breakpoints map.";
+  }
+}
+
+// 🔹 Max-width query (normal)
+@mixin max($break) {
+  $value: map-get($breakpoints, $break);
+  @if $value != null {
+    @media only screen and (max-width: $value) {
+      @content;
+    }
+  } @else {
+    @warn "Breakpoint `#{$break}` not found in $breakpoints map.";
+  }
+}
+
+// 🔹 Between (min to max)
+@mixin between($min, $max) {
+  $min-value: map-get($breakpoints, $min);
+  $max-value: map-get($breakpoints, $max);
+
+  @if $min-value != null and $max-value != null {
+    $min-fixed: if($min-value > 0, $min-value + 1px, 0);
+    @media only screen and (min-width: $min-fixed) and (max-width: $max-value) {
+      @content;
+    }
+  } @else {
+    @warn "One of the breakpoints `#{$min}` or `#{$max}` not found in $breakpoints map.";
+  }
+}
+
+// @include min(md) {...} // ≥ 768px
+// @include max(sm) {...} // ≤ 575px
+// @include between(sm, lg) {...} // 576px → 991px

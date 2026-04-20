@@ -1,0 +1,49 @@
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "../fonts/futura-lt/style.css";
+
+/* Font Awesome */
+@import "../vendors/fontawesome/scss/fontawesome";
+@import "../vendors/fontawesome/scss/solid";
+@import "../vendors/fontawesome/scss/brands";
+@import "../vendors/fontawesome/scss/regular";
+
+/* Bootstrap */
+@import "../vendors/bootstrap/scss/bootstrap";
+
+/* Swiper Slider */
+@import "../vendors/swiper/swiper.css";
+
+/* Multiselect */
+@import "../vendors/multiselect/select.css";
+
+/* Phone Number */
+@import "../vendors/phone-number/intlTelInput.css";
+
+/* Mixin */
+@import "mixins/breakpoint";
+@import "mixins/variables";
+@import "mixins/keyframe";
+
+/* Base */
+@import "base/reset";
+@import "base/common";
+
+/* Components */
+@import "components/buttons";
+@import "components/input";
+@import "components/loader";
+@import "components/to-top";
+@import "components/other";
+@import "components/cards";
+
+/* Layout */
+@import "layout/header";
+@import "layout/footer";
+
+/* Section */
+@import "sections/hero";
+@import "sections/info";
+@import "sections/service";
+@import "sections/contact";
+@import "sections/other";

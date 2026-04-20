@@ -1,0 +1,39 @@
+// ---------- Fonts
+$bodyFont: "Inter", sans-serif;
+$futuraLight: "Futura LT Light";
+$futuraRegular: "Futura LT";
+$futuraBold:"Futura LT Bold";
+$futuraExBold: "Futura LT ExtraBold";
+
+// ---------- Colors
+$colors: (
+  "primary": #6ee268,
+  "secondary": #b4e940,
+  "secondary_1": #94d438,
+  "white": #FFFFFF,
+  "black": #000000,
+  "title": #191919,
+  "text": #494949,
+  "textTwo": #465c16,
+  "bgOne": #17131b,
+  "bgTwo": #fcfcfc,
+  "border": #EAF0EC,
+  "placeholder": #C1C1C1,
+  "red": #f00,
+  "clr_1": #ef4444,
+  "clr_2": #f97316,
+  "clr_3": #a855f7,
+  "clr_4": #3b82f6,
+  "clr_5": #6b7280,
+  "clr_6": #22c55e,
+);
+
+@function clr($name) {
+  @return map-get($colors, $name);
+}
+
+/* Usage */
+/* .alert {
+  background-color: clr("warning");
+  color: clr("dark");
+} */

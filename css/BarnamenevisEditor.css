@@ -1,0 +1,190 @@
+/* BarnamenevisEditor - Programmer Code Editor Styles */
+
+/* Toolbar Styles */
+.barnamenevis-toolbar {
+    background: #2d3748;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.barnamenevis-toolbar select {
+    outline: none;
+    cursor: pointer;
+}
+
+.barnamenevis-toolbar button:hover {
+    background: #718096 !important;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.barnamenevis-toolbar button:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* CodeMirror Customizations */
+.CodeMirror {
+    font-family: 'Fira Code', 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    height: 400px;
+    border-radius: 0 0 4px 4px;
+}
+
+.CodeMirror-gutters {
+    background: #1a202c;
+    border-right: 1px solid #4a5568;
+}
+
+.CodeMirror-linenumber {
+    color: #718096;
+    font-size: 12px;
+    padding: 0 8px;
+}
+
+.CodeMirror-selected {
+    background: rgba(74, 85, 104, 0.3);
+}
+
+.CodeMirror-focused .CodeMirror-selected {
+    background: rgba(66, 153, 225, 0.3);
+}
+
+.CodeMirror-cursor {
+    border-left: 2px solid #63b3ed;
+}
+
+/* Dark Theme Adjustments */
+.CodeMirror-monokai .CodeMirror-gutters {
+    background: #272822;
+    border-right: 1px solid #49483e;
+}
+
+.CodeMirror-monokai .CodeMirror-linenumber {
+    color: #75715e;
+}
+
+/* Fold Gutter */
+.CodeMirror-foldgutter {
+    width: 20px;
+}
+
+.CodeMirror-foldgutter-open:after,
+.CodeMirror-foldgutter-folded:after {
+    color: #718096;
+    font-size: 12px;
+}
+
+/* Search Dialog */
+.CodeMirror-dialog {
+    background: #2d3748;
+    color: white;
+    border: 1px solid #4a5568;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+.CodeMirror-dialog input {
+    background: #4a5568;
+    color: white;
+    border: 1px solid #718096;
+    padding: 4px 8px;
+    border-radius: 4px;
+    outline: none;
+}
+
+.CodeMirror-dialog button {
+    background: #4299e1;
+    color: white;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.CodeMirror-dialog button:hover {
+    background: #3182ce;
+}
+
+/* Fullscreen Mode */
+.CodeMirror-fullscreen {
+    background: #1a202c;
+    z-index: 9999;
+}
+
+.CodeMirror-fullscreen .CodeMirror-gutters {
+    background: #1a202c;
+}
+
+/* Matching Brackets */
+.CodeMirror-matchingbracket {
+    background: rgba(72, 187, 120, 0.3);
+    color: #48bb78;
+}
+
+.CodeMirror-nonmatchingbracket {
+    background: rgba(245, 101, 101, 0.3);
+    color: #f56565;
+}
+
+/* Active Line */
+.CodeMirror-activeline-background {
+    background: rgba(74, 85, 104, 0.1);
+}
+
+.CodeMirror-activeline-gutter {
+    background: rgba(74, 85, 104, 0.1);
+}
+
+/* Search Matches */
+.CodeMirror-searching {
+    background: rgba(237, 137, 54, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .barnamenevis-toolbar {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+    
+    .barnamenevis-toolbar select,
+    .barnamenevis-toolbar button {
+        font-size: 11px;
+        padding: 3px 6px;
+    }
+    
+    .CodeMirror {
+        height: 300px;
+        font-size: 13px;
+    }
+}
+
+/* Loading Animation */
+.barnamenevis-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    background: #1a202c;
+    color: #718096;
+    font-family: monospace;
+}
+
+.barnamenevis-loading::after {
+    content: '';
+    width: 20px;
+    height: 20px;
+    border: 2px solid #4a5568;
+    border-top: 2px solid #63b3ed;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-left: 10px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

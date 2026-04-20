@@ -1,0 +1,264 @@
+// Benefits One
+.benefits_box_one {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background-color: clr("white");
+  border: 2px solid clr("border");
+  border-radius: 16px;
+  position: relative;
+  z-index: 4;
+  overflow: hidden;
+  box-shadow: 0 0 16px rgba(clr("black"), 0.1);
+  transition: all 0.4s ease-in-out;
+
+  svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+
+    rect {
+      fill: transparent;
+      stroke-width: 2px;
+      stroke: url(#grad);
+      stroke-dasharray: 300;
+      stroke-dashoffset: 300;
+      transition: stroke-dashoffset 1.2s ease;
+    }
+  }
+
+  i {
+    font-size: 32px;
+    color: clr("primary");
+    transition: 1.2s all;
+  }
+
+  h6 {
+    line-height: 1.4;
+    color: clr("title");
+    margin: 0;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+    
+    svg {
+      rect {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    i {
+      color: clr("secondary");
+    }
+  }
+}
+
+// System One
+.system_box_one {
+  padding: 24px;
+  background: linear-gradient(90deg, clr("secondary"), clr("secondary_1"));
+  box-shadow: 0 0 16px rgba(clr("black"), 0.1);
+  border-radius: 16px;
+  transition: all 0.4s ease-in-out;
+
+  h4 {
+    font-family: $futuraBold;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: darken(clr("secondary"), 40%);
+    margin-bottom: 16px;
+
+    span {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 60px;
+      height: 60px;
+      font-size: 30px;
+      color: clr("white");
+      background-color: darken(clr("secondary"), 40%);
+      border-radius: 50%;
+    }
+  }
+
+  p {
+    color: clr("textTwo");
+    margin-bottom: 0;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+// Steps One
+.steps_box_one {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background-color: clr("white");
+  border: 2px solid clr("border");
+  border-radius: 16px;
+  position: relative;
+  z-index: 4;
+  overflow: hidden;
+  box-shadow: 0 0 16px rgba(clr("black"), 0.1);
+  transition: all 0.4s ease-in-out;
+
+  svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+
+    rect {
+      fill: transparent;
+      stroke-width: 2px;
+      stroke: url(#grad);
+      stroke-dasharray: 300;
+      stroke-dashoffset: 300;
+      transition: stroke-dashoffset 1.2s ease;
+    }
+  }
+
+  span {
+    font-family: $futuraBold;
+    font-size: 4em;
+    font-weight: 900;
+    line-height: 1;
+    color: transparent;
+    -webkit-text-stroke: 1px clr("primary");
+  }
+
+  > div {
+    h5 {
+      font-family: $futuraBold;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: clr("title");
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 0;
+    }
+  }
+
+  &:hover {
+    transform: scale(1.05);
+
+    svg {
+      rect {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    span {
+      -webkit-text-stroke: 2px clr("secondary");
+    }
+  }
+}
+
+// FAQ One
+.faq_box_one {
+  padding: 32px;
+  background-color: clr("bgTwo");
+  border: 2px solid clr("border");
+  border-radius: 16px;
+  transition: all 0.4s ease-in-out;
+
+  @include max(md) {
+    padding: 24px 16px;
+  }
+
+  h5 {
+    color: clr("title");
+    font-family: $futuraBold;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  p {
+    margin-bottom: 0;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+    border-color: clr("primary");
+  }
+}
+
+// Service
+.service_box_one {
+  padding: 32px 16px;
+  border: 1px solid clr("primary");
+  border-left-width: 6px;
+  border-radius: 16px;
+  position: relative;
+  z-index: 4;
+  overflow: hidden;
+  box-shadow: 0 0 16px rgba(clr("black"), 0.1);
+  transition: all 0.4s ease-in-out;
+
+  h5 {
+    font-family: $futuraBold;
+    margin-bottom: 12px;
+  }
+
+  p {
+    margin-bottom: 0;
+
+    &.text_green {
+      color: clr("primary");
+      font-style: italic;
+    }
+
+    &.text_orange {
+      color: clr("clr_1");
+      font-style: italic;
+    }
+
+    &.text_purple {
+      color: clr("clr_3");
+      font-style: italic;
+    }
+
+    + p,
+    + ul {
+      margin-top: 16px;
+    }
+  }
+
+  .list_disk {
+    padding-left: 24px;
+
+    li {
+      + li {
+        margin-top: 8px;
+      }
+    }
+  }
+
+  &.two {
+    background-color: clr("white");
+    border-color: clr("clr_1");
+  }
+
+  &.three {
+    background-color: clr("white");
+    border-color: clr("clr_3");
+  }
+  
+  &:hover {
+    border-width: 6px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+  }
+}

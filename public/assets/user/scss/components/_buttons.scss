@@ -1,0 +1,120 @@
+// Btn
+.btn_main {
+  position: relative;
+  display: inline-block;
+  color: clr("title");
+  background-color: clr("primary");
+  font-size: 1em;
+  font-weight: 700;
+  line-height: 1em;
+  text-transform: capitalize;
+  border: none;
+  border-radius: 50px;
+  padding: 16px 24px;
+  transition: all 0.5s ease-in-out;
+  overflow: hidden;
+  z-index: 0;
+
+  @include max(md) {
+    padding: 14px 20px;
+  }
+
+  &:after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -15%;
+    right: 0;
+    width: 0;
+    height: 106%;
+    background-color: darken(clr("primary"), 10%);
+    transform: skew(45deg);
+    transition: all 0.4s ease-in-out;
+    z-index: -1;
+  }
+
+  &:hover {
+    color: clr("title");
+    background-color: transparent;
+
+    &:after {
+      width: 100%;
+      transform: skew(0deg);
+      left: 0;
+    }
+  }
+
+  &.btn_invert {
+    color: clr("title");
+    background-color: clr("white");
+
+    &:after {
+      background-color: clr("primary");
+    }
+
+    &:hover {
+      color: clr("title");
+    }
+  }
+}
+
+// CTA Btn
+.cta_btn {
+  position: relative;
+  display: block;
+  text-align: center;
+  border-radius: 16px;
+  padding: 24px;
+  background: linear-gradient(90deg, clr("secondary"), clr("secondary_1"));
+  box-shadow: 0 0 30px rgba(clr("black"), 0.1), 0 0 10px rgba(clr("black"), 0.2);
+  overflow: hidden;
+  transition: all 0.4s ease;
+
+  &:before {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: -120px;
+    height: 100%;
+    width: 90px;
+    background: rgba(clr("white"), 0.4);
+    transition: all 0.15s linear;
+    transform: skewX(-20deg) translateX(0);
+  }
+  
+  h3,
+  h4 {
+    font-family: $futuraExBold;
+    color: clr("white");
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    text-shadow: 2px 2px 2px rgba(clr("black"), 0.4);
+  }
+
+  p {
+    color: clr("textTwo");
+    font-size: 1.25em;
+    opacity: 0.8;
+    margin-bottom: 0;
+
+    @include max(md) {
+      font-size: 1.1em;
+    }
+  }
+
+  &:hover {
+    transform: scale(1.05);
+
+    @include max(md) {
+      transform: scale(1.02);
+    }
+    
+    &:before {
+      animation: ctaHover .9s 1 forwards;
+    }
+  }
+}

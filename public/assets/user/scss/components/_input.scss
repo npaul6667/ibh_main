@@ -1,0 +1,77 @@
+// Form Control
+.form-group {
+  position: relative;
+  margin-bottom: 16px;
+
+  label {
+    font-size: 1em;
+    font-weight: 500;
+    position: absolute;
+    z-index: 2;
+    top: 14px;
+    left: 24px;
+    cursor: text;
+    color: lighten(clr("text"), 25%);
+    transition: all 0.3s ease;
+
+    @include max(md) {
+      left: 16px;
+    }
+  }
+
+  .form-control {
+    height: auto;
+    font-size: 1em;
+    background-color: clr("white");
+    color: clr("text");
+    border: 1px solid clr("border");
+    border-radius: 8px;
+    outline: none;
+    box-shadow: none;
+    padding: 16px 24px;
+    transition: all 0.3s ease;
+
+    @include max(md) {
+      padding: 14px 16px;
+    }
+
+    &::placeholder {
+      font-weight: 400;
+    }
+
+    &:focus,
+    &:active {
+      border-color: clr("primary");
+
+      +label {
+        color: clr("primary");
+      }
+    }
+
+    &:focus,
+    &:valid,
+    &:active {
+      +label {
+        font-size: 12px;
+        top: -10px;
+        padding: 0 10px;
+        background-color: clr("white");
+      }
+    }
+  }
+}
+
+.error-text {
+  color: red;
+  font-size: 13px;
+  margin-top: 3px;
+  display: none;
+}
+
+.input-error {
+  border: 2px solid red !important;
+}
+
+.input-valid {
+  border: 2px solid green !important;
+}

@@ -1,0 +1,122 @@
+// Footer
+.main_footer {
+  padding-top: 80px;
+  background: clr("bgOne");
+  font-size: 15px;
+
+  @include max(md) {
+    font-size: 14px;
+    padding-top: 60px;
+  }
+
+  h6 {
+    font-family: $futuraExBold;
+    text-transform: uppercase;
+    color: clr("white");
+    margin-bottom: 20px;
+
+    @include max(md) {
+      margin-bottom: 15px;
+    }
+  }
+
+  .f_info {
+    color: lighten(clr("black"), 50%);
+
+    .logo_sec {
+      margin-bottom: 24px;
+
+      img {
+        width: auto;
+        height: 40px;
+
+        @include max(md) {
+          height: 30px;
+        }
+      }
+    }
+
+    p {
+      max-width: 320px;
+    }
+  }
+
+  .social_links {
+    ul {
+      li {
+        a {
+          color: clr("secondary");
+          background-color: clr("title");
+
+          &:hover {
+            color: clr("title");
+            background-color: clr("secondary");
+          }
+        }
+      }
+    }
+  }
+
+  .f_links {
+    ul {
+      li {
+        margin-bottom: 8px;
+
+        a {
+          color: lighten(clr("black"), 50%);
+          display: inline-block;
+          text-transform: capitalize;
+          transition: all 0.3s ease-in-out;
+
+          &:hover {
+            color: clr("secondary");
+          }
+        }
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+
+  .f_contact {
+    ul {
+      li {
+        margin-bottom: 8px;
+        color: lighten(clr("black"), 50%);
+
+        a {
+          display: inline-block;
+          color: lighten(clr("black"), 50%);
+          transition: all 0.3s ease-in-out;
+
+          &:hover {
+            color: clr("secondary");
+          }
+        }
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+
+  .f_copyright {
+    border-top: 1px solid rgba(clr("border"), 0.1);
+    text-align: center;
+    margin-top: 80px;
+    padding: 40px 0;
+
+    @include max(md) {
+      margin-top: 60px;
+      padding: 20px 0;
+    }
+
+    p {
+      color: lighten(clr("black"), 50%);
+      margin: 0;
+    }
+  }
+}

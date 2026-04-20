@@ -1,0 +1,140 @@
+CRITICAL - 2026-04-13 19:51:06 --> ErrorException: Undefined array key "header"
+[Method: GET, Route: admin/privacy_policy]
+in APPPATH/Views/admin/privacy-policy.php on line 16.
+ 1 APPPATH/Views/admin/privacy-policy.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "header"', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php', 16)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/privacy-policy', [], true)
+ 5 APPPATH/Controllers/Admin.php(244): view('admin/privacy-policy', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->privacy_policy()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-13 19:53:04 --> ErrorException: Undefined variable $privacy_policy2
+[Method: GET, Route: admin/privacy_policy]
+in APPPATH/Views/admin/privacy-policy.php on line 34.
+ 1 APPPATH/Views/admin/privacy-policy.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $privacy_policy2', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php', 34)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/privacy-policy', [], true)
+ 5 APPPATH/Controllers/Admin.php(244): view('admin/privacy-policy', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->privacy_policy()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-13 19:53:04 --> ErrorException: Undefined variable $privacy_policy2
+[Method: GET, Route: admin/privacy_policy]
+in APPPATH/Views/admin/privacy-policy.php on line 34.
+ 1 APPPATH/Views/admin/privacy-policy.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $privacy_policy2', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php', 34)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/privacy-policy', [], true)
+ 5 APPPATH/Controllers/Admin.php(244): view('admin/privacy-policy', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->privacy_policy()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-13 19:53:04 --> ErrorException: Undefined variable $privacy_policy2
+[Method: GET, Route: admin/privacy_policy]
+in APPPATH/Views/admin/privacy-policy.php on line 34.
+ 1 APPPATH/Views/admin/privacy-policy.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $privacy_policy2', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php', 34)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/privacy-policy', [], true)
+ 5 APPPATH/Controllers/Admin.php(244): view('admin/privacy-policy', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->privacy_policy()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-13 19:53:05 --> ErrorException: Undefined variable $privacy_policy2
+[Method: GET, Route: admin/privacy_policy]
+in APPPATH/Views/admin/privacy-policy.php on line 34.
+ 1 APPPATH/Views/admin/privacy-policy.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $privacy_policy2', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php', 34)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/privacy-policy', [], true)
+ 5 APPPATH/Controllers/Admin.php(244): view('admin/privacy-policy', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->privacy_policy()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-13 19:53:55 --> ErrorException: Undefined array key "header"
+[Method: GET, Route: admin/privacy_policy]
+in APPPATH/Views/admin/privacy-policy.php on line 34.
+ 1 APPPATH/Views/admin/privacy-policy.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "header"', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php', 34)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/privacy-policy', [], true)
+ 5 APPPATH/Controllers/Admin.php(244): view('admin/privacy-policy', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->privacy_policy()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-13 19:53:56 --> ErrorException: Undefined array key "header"
+[Method: GET, Route: admin/privacy_policy]
+in APPPATH/Views/admin/privacy-policy.php on line 34.
+ 1 APPPATH/Views/admin/privacy-policy.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "header"', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php', 34)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/privacy-policy', [], true)
+ 5 APPPATH/Controllers/Admin.php(244): view('admin/privacy-policy', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->privacy_policy()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-13 19:56:44 --> ErrorException: Undefined array key "header"
+[Method: GET, Route: admin/privacy_policy]
+in APPPATH/Views/admin/privacy-policy.php on line 34.
+ 1 APPPATH/Views/admin/privacy-policy.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "header"', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php', 34)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/privacy-policy.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/privacy-policy', [], true)
+ 5 APPPATH/Controllers/Admin.php(246): view('admin/privacy-policy', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->privacy_policy()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-13 20:04:43 --> ErrorException: Undefined array key "terms_condition"
+[Method: GET, Route: admin/terms_condition]
+in APPPATH/Views/admin/terms-condition.php on line 43.
+ 1 APPPATH/Views/admin/terms-condition.php(43): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "terms_condition"', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/terms-condition.php', 43)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/terms-condition.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/terms-condition', [], true)
+ 5 APPPATH/Controllers/Admin.php(267): view('admin/terms-condition', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->terms_condition()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-13 20:04:46 --> ErrorException: Undefined array key "terms_condition"
+[Method: GET, Route: admin/terms_condition]
+in APPPATH/Views/admin/terms-condition.php on line 43.
+ 1 APPPATH/Views/admin/terms-condition.php(43): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "terms_condition"', '/Applications/MAMP/htdocs/ibh_main/app/Views/admin/terms-condition.php', 43)
+ 2 SYSTEMPATH/View/View.php(240): include('/Applications/MAMP/htdocs/ibh_main/app/Views/admin/terms-condition.php')
+ 3 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('admin/terms-condition', [], true)
+ 5 APPPATH/Controllers/Admin.php(267): view('admin/terms-condition', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\Admin->terms_condition()
+ 7 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,104 @@
+// Press Release
+.press_release {
+  .press_slider {
+    position: relative;
+
+    &:before,
+    &:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 200px;
+      height: 100%;
+      z-index: 2;
+      background: linear-gradient(90deg, clr("white") 15%, rgba(clr("white"), 0) 100%);
+
+      @include max(md) {
+        width: 150px;
+      }
+    }
+
+    &:after {
+      left: auto;
+      right: 0;
+      background: linear-gradient(-90deg, clr("white") 15%, rgba(clr("white"), 0) 100%);
+    }
+
+    .swiper-slide {
+      width: 150px;
+
+      @include max(md) {
+        width: 120px;
+      }
+
+      .img_sec {
+        width: 100%;
+        text-align: center;
+
+        img {
+          display: inline-block;
+          width: 100px;
+
+          @include max(md) {
+            width: 80px;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Clients
+.clients_one {
+  .client_slider {
+    position: relative;
+
+    &:before,
+    &:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 200px;
+      height: 100%;
+      z-index: 2;
+      background: linear-gradient(90deg, clr("white") 15%, rgba(clr("white"), 0) 100%);
+
+      @include max(md) {
+        width: 150px;
+      }
+    }
+
+    &:after {
+      left: auto;
+      right: 0;
+      background: linear-gradient(-90deg, clr("white") 15%, rgba(clr("white"), 0) 100%);
+    }
+
+    .swiper-slide {
+      width: 150px;
+
+      @include max(md) {
+        width: 120px;
+      }
+
+      .img_sec {
+        width: 100%;
+        text-align: center;
+
+        img {
+          display: inline-block;
+          width: 100px;
+
+          @include max(md) {
+            width: 80px;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Booking One
+.booking_one {}

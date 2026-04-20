@@ -1,0 +1,211 @@
+// Benefits
+.benefits_one {
+  .benefits_box_one {
+    height: 100%;
+
+    @include max(md) {
+      height: auto;
+    }
+  }
+}
+
+// Honest
+.honest_one {
+  .img_sec {
+    max-width: 600px;
+    border-radius: 20px;
+    overflow: hidden;
+
+    @include max(md) {
+      margin-bottom: 32px;
+    }
+  }
+
+  ul {
+    font-size: 1.375em;
+    font-weight: 200;
+    line-height: 1.4;
+
+    @include max(md) {
+      font-size: 1.2em;
+    }
+
+    li {
+      display: flex;
+      align-items: start;
+      gap: 8px;
+
+      span {
+        top: 10px;
+      }
+
+      + li {
+        margin-top: 12px;
+      }
+    }
+  }
+}
+
+// Alone
+.alone_one {
+  background-color: #f8ffee;
+}
+
+// Our Story
+.story_one {
+  .img_sec {
+    max-width: 600px;
+    margin-left: auto;
+    border-radius: 20px;
+    overflow: hidden;
+
+    @include max(md) {
+      margin-top: 32px;
+    }
+  }
+}
+
+// System
+.system_one {
+  .system_box_one {
+    height: 100%;
+
+    @include max(md) {
+      height: auto;
+    }
+  }
+}
+
+// Steps
+.steps_one {
+  .steps_box_one {
+    height: 100%;
+
+    @include max(sm) {
+      height: auto;
+    }
+  }
+}
+
+// Before & After
+.before_one {
+  .box {
+    background-color: clr("white");
+    border-radius: 16px;
+    box-shadow: 0 0 16px rgba(clr("black"), 0.2);
+    overflow: hidden;
+  }
+}
+
+// Imagine
+.imagine_one {
+  .img_sec {
+    max-width: 600px;
+    border-radius: 20px;
+    overflow: hidden;
+
+    @include max(md) {
+      margin-bottom: 32px;
+    }
+  }
+
+  .section_title {
+    h2 {
+      color: clr("white");
+    }
+
+    p {
+      color: clr("white");
+      opacity: 0.8;
+    }
+  }
+}
+
+// FAQ
+.faq_one {
+  .faq_items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    .faq_box_one {
+      width: 100%;
+    }
+  }
+}
+
+// Founder
+.founder_one {
+  img {
+    width: 350px;
+    margin-bottom: 32px;
+  }
+}
+
+// Legal One
+.legal_one {
+  .section_title {
+    p {
+      +ul,
+      +p {
+        margin-top: 16px;
+      }
+    }
+  }
+
+  .info {
+    margin-top: 48px;
+
+    h4 {
+      font-family: $futuraBold;
+      color: clr("title");
+      margin-bottom: 12px;
+    }
+
+    h5 {
+      font-family: $futuraLight;
+      font-size: clamp(1.125rem, .6rem + 2vw, 1.25rem);
+      color: clr("title");
+      margin-bottom: 24px;
+    }
+
+    p {
+      margin-bottom: 16px;
+      padding-left: 20px;
+
+      &.bold_text {
+        font-weight: bold;
+        color: clr("title");
+        margin-bottom: 12px;
+        padding-left: 0;
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      b {
+        font-weight: 600;
+        color: clr("title");
+      }
+    }
+
+    .list_disk {
+      padding-left: 36px;
+
+      li {
+        +li {
+          margin-top: 8px;
+        }
+      }
+
+      + .bold_text {
+        margin-top: 24px;
+      }
+
+      + p {
+        margin-top: 16px;
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+.service_one {
+  .service_box_one {
+    height: 100%;
+
+    @include max(md) {
+      height: auto;
+    }
+  }
+}

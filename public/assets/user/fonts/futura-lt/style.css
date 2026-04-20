@@ -1,0 +1,24 @@
+@font-face {
+  font-family: 'Futura LT Light';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Futura LT Light'), url('FuturaLT-Light.woff') format('woff');
+}
+@font-face {
+  font-family: 'Futura LT';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Futura LT'), url('FuturaLT.woff') format('woff');
+}
+@font-face {
+  font-family: 'Futura LT Bold';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Futura LT Bold'), url('FuturaLT-Bold.woff') format('woff');
+}
+@font-face {
+  font-family: 'Futura LT ExtraBold';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Futura LT ExtraBold'), url('FuturaLT-ExtraBold.woff') format('woff');
+}
